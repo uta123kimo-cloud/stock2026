@@ -87,6 +87,6 @@
     }
   ],
   "data_source": "FinMind_Y9999_TAIEX",
-  "run_mode": "postmarket",
-  "generated_at": "2026-12-15 15:22"
+  "run_mode": "intraday",
+  "generated_at": "2026-12-16 12:39"
 }

@@ -9,7 +9,7 @@
       "action": "持有",
       "exit_signal": "—",
       "quality": "Pure",
-      "days_held": 3,
+      "days_held": 4,
       "curr_ret_pct": 7.61,
       "entry_price": 184.0,
       "close": 198.0,
@@ -28,7 +28,7 @@
       "action": "持有",
       "exit_signal": "—",
       "quality": "Pure",
-      "days_held": 38,
+      "days_held": 39,
       "curr_ret_pct": 0.0,
       "entry_price": 94.6,
       "close": 94.6,
@@ -54,6 +54,6 @@
   "active_path": "45",
   "backup_path": "423",
   "path_counts": {},
-  "run_mode": "postmarket",
-  "generated_at": "2026-12-15 15:22"
+  "run_mode": "intraday",
+  "generated_at": "2026-12-16 12:39"
 }
